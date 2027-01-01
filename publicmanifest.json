@@ -1,0 +1,15 @@
+{
+  "name": "Court Vision Pro",
+  "short_name": "Court Vision",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#040407",
+  "theme_color": "#040407",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
